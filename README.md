@@ -1,9 +1,17 @@
 # MatrixOS updates
 
-Public signed update packages for MatrixOS on PlayStation 2. The development repository remains private.
+Public install packages and signed Ethernet update metadata for PS2 MatrixOS. The development repository and its history remain private.
 
-The next update adds **Settings → Updates**, with Ethernet release checks and missing front-cover installation in the dedicated `MATRIXOS-COVERS` HDD folder. Existing covers are preserved. Runtime updates target the marked MatrixOS spare card, retain the previous runtime, and stop when there is insufficient free space.
+## Install v0.0.19
 
-This channel is being initialized. Downloadable packages and instructions will appear in Releases after validation. Do not manually install a manifest or signature file.
+Download **MatrixOS-0.0.19-USB.zip** and the start guide from the [latest release](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/latest). Install this update once on your existing MatrixOS spare card using the included guarded setup. Keep your original working boot card safe. The package includes the native dashboard, loader, updater and 12 front covers.
 
-No console firmware, game images, save files, private credentials or signing keys are distributed here. License notices and corresponding third-party sources accompany the downloadable packages.
+After installation, connect Ethernet to your router, then open **Settings → Updates**. Choose **Download missing front covers to HDD** to add matching artwork in `MATRIXOS-COVERS/ART`; existing games, covers, saves and boot files are preserved. Future signed versions appear under **Check for MatrixOS updates**. Runtime updates target the marked running MatrixOS spare and retain the previous version. Space and configuration checks can stop an update safely. Follow the included guide.
+
+The optional Complete-HDD-Front-Covers ZIP contains 10,189 display-sized front covers for offline use. Matching is by exact game serial and region, so not every edition has a usable cover. Artwork belongs to its respective owners. No games, console firmware, private keys or GitHub credentials are distributed.
+
+## Verification and source
+
+HTTPS certificate/hostname verification, signed metadata, bounded downloads and file hashes are checked by the native updater. Release assets include corresponding source, dependency notices and checksums. `stable.txt` and `stable.sig` are the console update feed. Do not modify the feed without the offline release signing key.
+
+Native emulator checks passed for GitHub downloads, generated-card updates, additive cover writes, signature rejection and original-file preservation. Physical Ethernet, cold boot and retail-game compatibility require console testing. No user PS2 storage was accessed during development.
