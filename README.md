@@ -1,5 +1,9 @@
 # MatrixOS updates
 
+**Complete OFFLINE USB bundle:** [Download the offline USB bundle](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.19/MatrixOS-0.0.19-Offline-USB.zip) (about 290 MB). All 10,189 available front covers are included; Ethernet is not required. Extract it and copy the complete **MatrixOS-USB-Offline-0.0.19** folder to the USB root. Launch `mass:/MatrixOS-USB-Offline-0.0.19/MATRIXOS-SETUP.ELF` in LaunchELF. If v0.0.19 is already installed, press **Triangle** for HDD cover copying, then **Cross** to confirm. This action preserves existing HDD files and boot settings and does not reinstall the card runtime. A repeat run keeps finished covers. The optional spare-card installer remains available as a separate explicit choice. The bundle includes stable v0.0.19, optimized covers, the tested importer, exact corresponding source and notices. Offline copy/resume, tamper rejection, full-catalog review and the actual installer-menu handoff passed with Ethernet disabled on generated emulator storage; physical-console confirmation remains pending.
+
+
+
 Public install packages and signed Ethernet update metadata for PS2 MatrixOS. The development repository and its history remain private.
 
 ## Install v0.0.19
