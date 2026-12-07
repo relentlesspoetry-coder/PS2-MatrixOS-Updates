@@ -2,6 +2,9 @@ MatrixOS v0.0.22 — Update from the main menu
 
 Keep the existing boot card, game HDD and saved games as they are.
 
+USB ZIPs contain only MatrixOS-USB-Offline-0.0.22. Copy that folder to USB.
+Source, test results and checksums are separate release downloads.
+
 UPGRADING FROM v0.0.21 (one time)
 1. Download MatrixOS-0.0.22-Update-USB.zip and extract it on your PC.
    The larger Offline-USB.zip also works and includes fresh setup and covers.
