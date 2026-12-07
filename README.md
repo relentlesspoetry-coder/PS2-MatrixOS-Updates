@@ -1,17 +1,29 @@
-# MatrixOS public updates
+# MatrixOS updates
 
-## v0.0.21 installer fix 1
+**v0.0.22 adds Update → Online / Offline to the main menu.**
 
-The original installer could report PS2BBL/XCONFIG.INI as a folder even when it was a regular file. The corrected installer uses directory-entry attributes. A real folder collision still stops without deleting anything. Dashboard/game binaries remain v0.0.21.
+[Download the software Update USB package](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.22/MatrixOS-0.0.22-Update-USB.zip) · [Complete setup + covers](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.22/MatrixOS-0.0.22-Offline-USB.zip) · [Start guide](MatrixOS-0.0.22-START.txt) · [Release, checksums and corresponding source](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.22)
 
-[Small one-file USB patch](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.21-installer-fix1/MatrixOS-0.0.21-Installer-Fix.zip) · [Complete corrected offline USB package](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.21-installer-fix1/MatrixOS-0.0.21-Offline-USB-Installer-Fix.zip)
+For the first upgrade from v0.0.21, extract the ZIP and copy
+`MatrixOS-USB-Offline-0.0.22` to the USB root. Open MatrixOS **Apps → USB drive →
+MatrixOS-USB-Offline-0.0.22 → MATRIXOS-UPDATE.ELF**, select **Offline** and confirm.
+It installs program files on the existing MatrixOS card and returns to Games.
 
-Already have the .21 USB folder? Extract the small patch on your PC and replace only **KELFBinder.lua** inside your USB's **MatrixOS-USB-Offline-0.0.21/INSTALL/** folder. Keep the other USB files. Run **MATRIXOS-SETUP.ELF** again and select **Update version**. Spare card in slot 2; your working original may stay in slot 1.
+After that, use the main-menu **Update** tab:
+- **Online** checks and downloads the signed public GitHub release over Ethernet.
+- **Offline** reads the complete extracted release folder from USB. No network is required.
 
-For a new download, extract the complete corrected ZIP and copy only **MatrixOS-USB-Offline-0.0.21** to the USB root. The menu offers **Install fresh** or **Update version**. Only program-manifest files are replaced; game saves/settings remain. No formatting or recursive deletion is provided. The offline copier adds missing HDD front covers while preserving existing files.
+Boot settings, game profiles, favourites, saved trophies, saves and other storage
+are preserved by software updates. Keep power on during copying. Same-version
+Offline installation can repair program files; older versions are refused.
+No LaunchELF, R1 restart or card shuffle is required for a working marked setup.
+A separate spare-card fresh-install/recovery utility remains in the full download.
 
-The actual pinned helper and real 51-file payload passed read-only preflight on a generated virtual card after reproducing the original directory-test error. Host checks also cover fresh/update operation with the broken predicate forced true and refusal of a genuine directory at the config path. Physical-console installation still needs user testing.
+The complete pack retains front covers and an additive USB-to-HDD artwork importer.
+Software updates do not recopy artwork. Never delete files labelled corrupted data
+in the Sony browser merely to update; homebrew folders may lack Sony save icons.
 
-The .21 runtime provides search/favourites, scrolling controls and adaptive cover read-ahead, cached title layout, saved local trophy browsing and USB Apps fixes. Quiet menu effects remain; music stays off. Experimental trophy monitoring remains opt-in and limited to 16 prepared rules per session, without official account awards or bundled retail sets.
-
-Development history remains private. Releases include corresponding source, dependency sources, checksums and licensing/provenance records. The signed runtime feed stays at v0.0.21 because this patch changes only the USB installer script.
+The development repository remains private. Public packages include corresponding
+source, third-party notices, checksums and emulator evidence. Physical PS2 testing
+still depends on the user's console. Historical artwork/branding licensing
+limitations are retained in LICENSE-STATUS.md; no general license is inferred.

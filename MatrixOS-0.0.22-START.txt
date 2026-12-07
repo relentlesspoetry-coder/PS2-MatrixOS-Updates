@@ -1,0 +1,48 @@
+MatrixOS v0.0.22 — Update from the main menu
+
+Keep the existing boot card, game HDD and saved games as they are.
+
+UPGRADING FROM v0.0.21 (one time)
+1. Download MatrixOS-0.0.22-Update-USB.zip and extract it on your PC.
+   The larger Offline-USB.zip also works and includes fresh setup and covers.
+2. Copy the extracted MatrixOS-USB-Offline-0.0.22 folder to the USB root.
+   Keep the folder together. Do not copy the ZIP file itself to the PS2.
+3. In the running MatrixOS, open Apps > USB drive >
+   MatrixOS-USB-Offline-0.0.22 > MATRIXOS-UPDATE.ELF.
+4. Select Offline, then Cross to confirm the verified update.
+5. Keep power on. MatrixOS replaces its program files and returns to Games.
+
+FUTURE UPDATES
+Open Update from the main menu:
+- Online: connect Ethernet to your router. MatrixOS checks the public GitHub
+  update channel, verifies the signed release, and offers the newer version.
+- Offline: put the complete extracted release folder on a USB drive, choose
+  Offline, and confirm. No Ethernet connection is needed.
+
+Both methods update the currently running marked MatrixOS card in place.
+There is no need to hold R1, launch LaunchELF, move cards or change boot settings.
+The update keeps game profiles, favourites, library cache, trophies and saves.
+The other memory card, boot configuration, USB files and HDD files are unchanged.
+Keep power on during copying. An interrupted/failed copy may require retrying
+MATRIXOS-UPDATE.ELF from the USB. Same-version Offline updates repair program files.
+Older packages are refused. Connect only one update USB/package at a time.
+
+FIRST INSTALL / RECOVERY ONLY
+MATRIXOS-SETUP.ELF is the separate SCPH-50001 spare-card setup utility.
+Use Install fresh for a spare without a working MatrixOS installation, or
+Update version to replace/restore an existing spare setup. This separate utility
+still targets the spare in slot 2. A normal Update-menu upgrade does not use it.
+Never format or delete saves to apply a software update.
+
+COVER ART
+This complete download retains the offline cover pack and independent
+INSTALL/COPY-COVERS.ELF importer. Software updates do not recopy your artwork.
+The importer only adds missing verified covers to MATRIXOS-COVERS on the HDD.
+Existing artwork and games are kept. All full-detail covers cannot fit on 8MB cards.
+
+SOURCE / VALIDATION
+The development repository remains private. Signed update packages and matching
+source are public at relentlesspoetry-coder/PS2-MatrixOS-Updates on GitHub.
+Native builds and generated-storage emulator tests are provided with the release.
+Physical PS2 testing still depends on your console; no physical storage was used
+while building or validating this release.
