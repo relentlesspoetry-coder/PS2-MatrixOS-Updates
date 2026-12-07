@@ -1,21 +1,28 @@
 # MatrixOS updates
 
-**Complete OFFLINE USB bundle:** [Download the offline USB bundle](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.19/MatrixOS-0.0.19-Offline-USB.zip) (about 290 MB). All 10,189 available front covers are included; Ethernet is not required. Extract it and copy the complete **MatrixOS-USB-Offline-0.0.19** folder to the USB root. Launch `mass:/MatrixOS-USB-Offline-0.0.19/MATRIXOS-SETUP.ELF` in LaunchELF. If v0.0.19 is already installed, press **Triangle** for HDD cover copying, then **Cross** to confirm. This action preserves existing HDD files and boot settings and does not reinstall the card runtime. A repeat run keeps finished covers. The optional spare-card installer remains available as a separate explicit choice. The bundle includes stable v0.0.19, optimized covers, the tested importer, exact corresponding source and notices. Offline copy/resume, tamper rejection, full-catalog review and the actual installer-menu handoff passed with Ethernet disabled on generated emulator storage; physical-console confirmation remains pending.
+**Latest release: MatrixOS v0.0.20**
 
+[Download the complete offline USB package](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.20/MatrixOS-0.0.20-Offline-USB.zip) · [Start guide](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.20/MatrixOS-0.0.20-START.txt) · [Latest release and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/latest)
 
+Extract the package and copy **MatrixOS-USB-Offline-0.0.20** to a FAT32 USB root. In LaunchELF run `mass:/MatrixOS-USB-Offline-0.0.20/MATRIXOS-SETUP.ELF`. **Triangle** copies missing matching front covers to the internal HDD; review and confirm with **Cross**. Ethernet is unnecessary. Existing games, covers, saves and HDD boot files are kept; repeat copies skip finished covers. The catalog includes 10,189 exact-ID fronts, with matching dependent on the game's edition and serial.
 
-Public install packages and signed Ethernet update metadata for PS2 MatrixOS. The development repository and its history remain private.
+**Cross** at the setup menu is the separate spare-card installer. Keep the original boot card removed and the recognized MatrixOS spare in slot 2. The installer adds MATRIXOS20, keeps prior runtime folders, verifies files, then changes only that spare's generated startup target after on-console confirmation. Unknown/custom setups or insufficient space stop the operation; no formatting or deletion is offered. Follow the included guide.
 
-## Install v0.0.19
+## New in v0.0.20
 
-Download **MatrixOS-0.0.19-USB.zip** and the start guide from the [latest release](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/latest). Install this update once on your existing MatrixOS spare card using the included guarded setup. Keep your original working boot card safe. The package includes the native dashboard, loader, updater and 12 front covers.
+- Faster full-detail cover browsing: a shared 32-cover RAM cache, idle read-ahead of adjacent rows and cached uploads without another storage-worker handoff.
+- Independent per-game RAW cheat selections and video/field settings.
+- Start + Select remains the held return-to-Games shortcut.
+- Optional experimental offline achievement monitoring with permanent records saved on controlled return.
 
-After installation, connect Ethernet to your router, then open **Settings → Updates**. Choose **Download missing front covers to HDD** to add matching artwork in `MATRIXOS-COVERS/ART`; existing games, covers, saves and boot files are preserved. Future signed versions appear under **Check for MatrixOS updates**. Runtime updates target the marked running MatrixOS spare and retain the previous version. Space and configuration checks can stop an update safely. Follow the included guide.
+In the generated emulator comparison, a preloaded next-row wait fell from 1.20 s to 0.10 s and returning to the previous row from 0.60 s to 0.10 s. Those moves needed no foreground HDD reads, with full-detail texture samples unchanged. These are emulator timings with a 100 ms polling interval, not physical-console guarantees. Uncached pages still require storage reads.
 
-The optional Complete-HDD-Front-Covers ZIP contains 10,189 display-sized front covers for offline use. Matching is by exact game serial and region, so not every edition has a usable cover. Artwork belongs to its respective owners. No games, console firmware, private keys or GitHub credentials are distributed.
+Experimental achievements are disabled at ordinary cold boot and require explicit opt-in plus separately prepared hash-matched rules. Current gameplay capacity is 16 rules; there are no bundled retail sets or official account submissions. Powering off before returning can lose unsaved session unlocks. Trophy browsing, notifications, full-set capacity and retail/physical-console validation remain pending.
 
-## Verification and source
+## Signed updates and source
 
-HTTPS certificate/hostname verification, signed metadata, bounded downloads and file hashes are checked by the native updater. Release assets include corresponding source, dependency notices and checksums. `stable.txt` and `stable.sig` are the console update feed. Do not modify the feed without the offline release signing key.
+Settings → Updates checks signed public GitHub metadata over certificate-verified HTTPS. New runtime files target only the running marked spare; the previous version remains available. The offline USB method works without Ethernet. `stable.txt` and `stable.sig` are the console update feed.
 
-Native emulator checks passed for GitHub downloads, generated-card updates, additive cover writes, signature rejection and original-file preservation. Physical Ethernet, cold boot and retail-game compatibility require console testing. No user PS2 storage was accessed during development.
+Release assets include corresponding source, pinned dependency archives, licensing records and checksums. The development repository and its history remain private. Artwork belongs to its respective owners. No games, console firmware, private signing keys or GitHub credentials are distributed. Publishing or downloading a package does not access your PS2 storage.
+
+Validation: 212 Python tests, five host C programs, reproducible native builds, two game-return cycles, fresh-start journal reload, signed additive update/tamper checks, and offline cover copy/resume/review checks on generated storage. Physical-console and retail-game compatibility still require testing.
