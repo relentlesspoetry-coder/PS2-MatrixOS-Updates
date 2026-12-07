@@ -1,0 +1,52 @@
+MatrixOS v0.0.23
+
+UPDATE AN EXISTING INSTALL
+1. Download MatrixOS-0.0.23-Update-USB.zip.
+2. Extract its single MatrixOS-USB-Offline-0.0.23 folder onto your USB.
+3. In MatrixOS choose Update, then Offline. Confirm the verified update.
+4. After returning, the logo should show v0.0.23.
+
+NEW INSTALL / COMPLETE COVER PACKAGE
+Use MatrixOS-0.0.23-Offline-USB.zip instead. Extract its single folder onto USB.
+Run MATRIXOS-SETUP.ELF once from your existing launcher. Choose Install fresh
+for a spare without MatrixOS, or Update version to replace/restore its files.
+The setup targets the spare in slot 2. Existing original card and HDD files
+are preserved. Do not delete entries marked corrupted in the stock browser:
+non-save homebrew folders can appear this way.
+
+HDD CHEATS
+Both USB editions include optional cheat packs. After updating, open Home,
+choose USB apps, then open MatrixOS-USB-Offline-0.0.23 and MATRIXOS-CHEATS.ELF.
+Press Cross to copy new packs into MATRIXOS-CHEATS/CHT on the internal HDD.
+Existing files are kept. USB, games, saves and boot configuration are unchanged.
+Then select a game, press Square, and open Cheat Codes. All cheats default Off.
+Select codes and press Square to save this game's choices.
+811 NTSC-U disc-ID packs are included. Unsupported code groups are omitted
+whole. The executable's master-hook instructions must match before a pack
+can be enabled. Not every title or disc revision is supported; mismatched
+packs are refused. These packs have not been validated on retail hardware.
+Existing CHT/<game-ID>.cht files take priority over the new pack.
+
+SETTINGS
+One page contains video output and menu audio only. Confirming a new video
+mode automatically saves it. Normal startup restores that picture without a
+confirmation dialog. A new mode still has a 15-second undo timer.
+For a display problem, hold L1 + R1 during the first five seconds of startup
+to use 480i for that session. This does not change the saved mode.
+Audio changes are saved with Square. Scrolling effects only; no music.
+
+HOME
+Main menu: Home, Games, Saves, Trophies, Update, Settings.
+Home shows recently played games, favourites, USB apps and recent trophies.
+D-pad chooses a panel; L1/R1 chooses an item; Cross opens or plays it.
+Games still opens automatically at startup. Select opens library tools,
+including favourites. Square opens the selected game's labelled settings.
+The Trophies tab shows existing local records; recent unlock history starts
+with records written by this version. Offline awards are not synced to RA.
+
+STORAGE
+Only authorized MatrixOS runtime files on the marked spare are updated.
+The full cover tool adds artwork under MATRIXOS-COVERS. The cheat tool adds
+only previously absent files under MATRIXOS-CHEATS. Neither formats a disk,
+removes existing files nor changes the original boot card.
+Keep power on while an installation is writing files.

@@ -1,33 +1,19 @@
 # MatrixOS updates
 
-**v0.0.22 adds Update → Online / Offline to the main menu.**
+Public install/update packages for MatrixOS. Development history remains in the private PS2-MatrixOS repository.
 
-[Download the software Update USB package](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.22/MatrixOS-0.0.22-Update-USB.zip) · [Complete setup + covers](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.22/MatrixOS-0.0.22-Offline-USB.zip) · [Start guide](MatrixOS-0.0.22-START.txt) · [Release, checksums and corresponding source](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.22)
+## Latest: v0.0.23
 
-The USB ZIPs contain **only the ready-to-copy MatrixOS folder**. Source,
-validation reports and checksums are separate downloads. Older uploaded ZIPs
-have been taken down. Program binaries and the signed update feed are unchanged.
+[Download the update USB ZIP](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.23/MatrixOS-0.0.23-Update-USB.zip) for an existing install, or the [full offline USB ZIP](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.23/MatrixOS-0.0.23-Offline-USB.zip) for fresh setup and the complete cover pack.
 
-For the first upgrade from v0.0.21, extract the ZIP and copy
-`MatrixOS-USB-Offline-0.0.22` to the USB root. Open MatrixOS **Apps → USB drive →
-MatrixOS-USB-Offline-0.0.22 → MATRIXOS-UPDATE.ELF**, select **Offline** and confirm.
-It installs program files on the existing MatrixOS card and returns to Games.
+Each USB ZIP contains one runnable folder, MatrixOS-USB-Offline-0.0.23. Copy that folder to USB. In MatrixOS use **Update → Offline**. Setup is only needed for a new/repaired spare card.
 
-After that, use the main-menu **Update** tab:
-- **Online** checks and downloads the signed public GitHub release over Ethernet.
-- **Offline** reads the complete extracted release folder from USB. No network is required.
+The new navigation is Home, Games, Saves, Trophies, Update, Settings. Home shows recent games, favourites, USB apps and recent local trophies. Settings is one video/audio page; confirmed resolutions are saved and no longer ask at every boot. Game windows have fully visible headings and tabs at HD output.
 
-Boot settings, game profiles, favourites, saved trophies, saves and other storage
-are preserved by software updates. Keep power on during copying. Same-version
-Offline installation can repair program files; older versions are refused.
-No LaunchELF, R1 restart or card shuffle is required for a working marked setup.
-A separate spare-card fresh-install/recovery utility remains in the full download.
+Both USB editions include optional HDD cheat packs. Open Home → USB apps → MatrixOS-USB-Offline-0.0.23 → MATRIXOS-CHEATS.ELF to add new files under MATRIXOS-CHEATS/CHT. Existing files are preserved. Codes default Off and require an exact executable master-hook match; regional/revision coverage varies. Retail hardware testing remains necessary.
 
-The complete pack retains front covers and an additive USB-to-HDD artwork importer.
-Software updates do not recopy artwork. Never delete files labelled corrupted data
-in the Sony browser merely to update; homebrew folders may lack Sony save icons.
+[Read the start guide](MatrixOS-0.0.23-START.txt) · [All release files](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.23)
 
-The development repository remains private. Corresponding source and emulator evidence are separate `.tar.gz` downloads.
-Required third-party notices are kept in the USB folder’s `INSTALL/LEGAL.txt`. Physical PS2 testing
-still depends on the user's console. Historical artwork/branding licensing
-limitations are retained in LICENSE-STATUS.md; no general license is inferred.
+Corresponding source and validation records are separate .tar.gz downloads. Checksums and the start guide are separate release assets. Minimal required notices stay inside INSTALL/LEGAL.txt in the runnable folder.
+
+Program updates preserve the original card, HDD games, saves and boot configuration. Full offline artwork and cheat tools add files only in their named folders. No physical storage was accessed in development tests. Offline paths do not start Ethernet.
