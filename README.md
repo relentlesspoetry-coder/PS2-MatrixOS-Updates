@@ -1,28 +1,13 @@
-# MatrixOS updates
+# MatrixOS public updates
 
-**Latest release: MatrixOS v0.0.20**
+[Download MatrixOS v0.0.21 — complete offline USB package](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.21/MatrixOS-0.0.21-Offline-USB.zip)
 
-[Download the complete offline USB package](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.20/MatrixOS-0.0.20-Offline-USB.zip) · [Start guide](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.20/MatrixOS-0.0.20-START.txt) · [Latest release and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/latest)
+Extract the archive and copy only **MatrixOS-USB-Offline-0.0.21** to the top level of your USB. From LaunchELF run the MATRIXOS-SETUP.ELF inside it.
 
-Extract the package and copy **MatrixOS-USB-Offline-0.0.20** to a FAT32 USB root. In LaunchELF run `mass:/MatrixOS-USB-Offline-0.0.20/MATRIXOS-SETUP.ELF`. **Triangle** copies missing matching front covers to the internal HDD; review and confirm with **Cross**. Ethernet is unnecessary. Existing games, covers, saves and HDD boot files are kept; repeat copies skip finished covers. The catalog includes 10,189 exact-ID fronts, with matching dependent on the game's edition and serial.
+Put the spare card in slot 2; the original working card can remain in slot 1. Choose **Install fresh** or **Update version**. Update replaces MatrixOS program files and restores missing ones, preserving game saves and profile records. No formatting or recursive deletion is provided. After installation the offline front-cover copier opens; review and confirm to add missing covers under MATRIXOS-COVERS while preserving existing HDD files. No Ethernet needed.
 
-**Cross** at the setup menu is the separate spare-card installer. Keep the original boot card removed and the recognized MatrixOS spare in slot 2. The installer adds MATRIXOS20, keeps prior runtime folders, verifies files, then changes only that spare's generated startup target after on-console confirmation. Unknown/custom setups or insufficient space stop the operation; no formatting or deletion is offered. Follow the included guide.
+v0.0.21 adds controller search/favourites, scrolling options and adaptive cover read-ahead, cached title layout, a saved local trophy browser, and USB Apps directory fixes. The blue PS2 theme/fonts, full-detail covers and quiet menu effects remain; music stays off. Start + Select remains the held controller return gesture.
 
-## New in v0.0.20
+Experimental achievement monitoring remains opt-in with separately prepared hash-matched packs and at most 16 rules per session. No official account awards, bundled retail sets, full-set guarantee or trophy overlay are included.
 
-- Faster full-detail cover browsing: a shared 32-cover RAM cache, idle read-ahead of adjacent rows and cached uploads without another storage-worker handoff.
-- Independent per-game RAW cheat selections and video/field settings.
-- Start + Select remains the held return-to-Games shortcut.
-- Optional experimental offline achievement monitoring with permanent records saved on controlled return.
-
-In the generated emulator comparison, a preloaded next-row wait fell from 1.20 s to 0.10 s and returning to the previous row from 0.60 s to 0.10 s. Those moves needed no foreground HDD reads, with full-detail texture samples unchanged. These are emulator timings with a 100 ms polling interval, not physical-console guarantees. Uncached pages still require storage reads.
-
-Experimental achievements are disabled at ordinary cold boot and require explicit opt-in plus separately prepared hash-matched rules. Current gameplay capacity is 16 rules; there are no bundled retail sets or official account submissions. Powering off before returning can lose unsaved session unlocks. Trophy browsing, notifications, full-set capacity and retail/physical-console validation remain pending.
-
-## Signed updates and source
-
-Settings → Updates checks signed public GitHub metadata over certificate-verified HTTPS. New runtime files target only the running marked spare; the previous version remains available. The offline USB method works without Ethernet. `stable.txt` and `stable.sig` are the console update feed.
-
-Release assets include corresponding source, pinned dependency archives, licensing records and checksums. The development repository and its history remain private. Artwork belongs to its respective owners. No games, console firmware, private signing keys or GitHub credentials are distributed. Publishing or downloading a package does not access your PS2 storage.
-
-Validation: 212 Python tests, five host C programs, reproducible native builds, two game-return cycles, fresh-start journal reload, signed additive update/tamper checks, and offline cover copy/resume/review checks on generated storage. Physical-console and retail-game compatibility still require testing.
+Validation uses generated homebrew and emulator storage, not the user's physical console or game disks. Development history remains private. Releases include corresponding source, dependency sources, checksums and licensing/provenance notices. Those notices do not grant ownership of commercial artwork or historical project assets.
