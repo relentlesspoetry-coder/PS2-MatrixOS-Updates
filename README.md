@@ -2,20 +2,20 @@
 
 Public install/update packages for MatrixOS. Development history remains in the private PS2-MatrixOS repository.
 
-## Latest: v0.0.24
+## Latest: v0.0.25
 
-[Download the update USB ZIP](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.24/MatrixOS-0.0.24-Update-USB.zip) for an existing install, or the [full offline USB ZIP](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.24/MatrixOS-0.0.24-Offline-USB.zip) for fresh setup and the complete cover pack.
+[Download the complete USB ZIP](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.25/MatrixOS-0.0.25-Offline-USB.zip).
 
-Each USB ZIP contains one runnable folder, MatrixOS-USB-Offline-0.0.24. Copy that folder to USB. In MatrixOS use **Update → Offline**. Setup is only needed for a new/repaired spare card.
+Extract its single **MatrixOS-USB-Offline-0.0.25** folder onto USB. For first setup, repair, or adding all bundled content, launch **MATRIXOS-SETUP.ELF** once. Choose **Install fresh** or **Update version** for the spare in slot 2. Runtime, engine, 10,189 front covers and 811 compatible NTSC-U cheat candidate packs install in one flow. There are no separate cover or cheat installation tasks.
 
-v0.0.24 addresses blue blocks covering game-window headings in HD modes. Window borders no longer use a large bright undercoat, and unchanged game dialogs remain still until a setting or message changes. Selected resolution, font and theme are retained. The reported real-console artifact still needs physical confirmation; earlier emulator captures alone did not reveal it.
+The native updater and complete installer use clean framed panels, MatrixOS PS2 controller icons, a verified percentage and a blue filled progress bar. Incomplete copies stay below 100% and can be retried. Existing original card, HDD games, saves and files are preserved. New artwork and cheats are added only inside MATRIXOS-COVERS and MATRIXOS-CHEATS. Offline installation does not start Ethernet.
 
-Unsupported legacy HDD cheat files no longer hide a compatible installed pack. Supported custom files retain priority; master-hook verification and default-off behavior remain.
+Future program updates use **Update → Online** (Ethernet/GitHub) or **Update → Offline** (USB). The complete setup flow is the way to install all bundled HDD content at once.
 
-Both USB editions include optional HDD cheat packs. Open Home → USB apps → MatrixOS-USB-Offline-0.0.24 → MATRIXOS-CHEATS.ELF to add new files under MATRIXOS-CHEATS/CHT. Existing files are preserved. Codes default Off and require an exact executable master-hook match; regional/revision coverage varies. Retail hardware testing remains necessary.
+Start + Select now uses a fresh return-loader handoff after game shutdown. Homebrew emulator returns pass; Evergrace still needs physical-console confirmation.
 
-[Read the start guide](MatrixOS-0.0.24-START.txt) · [All release files](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.24)
+Cheats default Off. Availability depends on exact game region/revision and master-hook validation; not every title is supported. Retail hardware testing remains necessary. Offline trophy records do not sync to RetroAchievements.
 
-Corresponding source and validation records are separate .tar.gz downloads. Checksums and the start guide are separate release assets. Minimal required notices stay inside INSTALL/LEGAL.txt in the runnable folder.
+[Read the start guide](MatrixOS-0.0.25-START.txt) · [All release files](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.25)
 
-Program updates preserve the original card, HDD games, saves and boot configuration. Full offline artwork and cheat tools add files only in their named folders. No physical storage was accessed in development tests. Offline paths do not start Ethernet.
+Corresponding source and validation records are separate .tar.gz downloads. Checksums and the start guide are separate assets. Only runnable files and required INSTALL/LEGAL.txt notices are inside the USB ZIP. No physical storage was accessed during development tests.

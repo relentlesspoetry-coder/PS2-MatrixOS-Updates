@@ -1,0 +1,77 @@
+MatrixOS v0.0.25
+
+COMPLETE INSTALL: ONE FLOW
+Download MatrixOS-0.0.25-Offline-USB.zip. Extract its single
+MatrixOS-USB-Offline-0.0.25 folder onto your USB stick.
+All runtime files, the game engine, 10,189 front covers and 811 supported
+NTSC-U cheat candidate packs are included. No separate cover or cheat
+utility needs to be run after setup.
+
+1. Keep your original working boot card in slot 1 and the spare in slot 2.
+2. Connect the USB and internal HDD. Launch MATRIXOS-SETUP.ELF from the
+   extracted USB folder, using your existing launcher or Home / USB apps.
+3. Choose Install fresh for a spare without MatrixOS, or Update version
+   to replace/repair the existing MatrixOS installation on the spare.
+4. Confirm the complete install. Runtime files install first; cover art
+   and cheats continue automatically. Keep power and USB/HDD connected.
+5. Wait for Installation complete and 100%. Power off; use the spare
+   in slot 1 to boot MatrixOS. The USB is no longer needed for browsing.
+
+An update from an older installation that lacks the HDD packs should use
+this same complete setup once. It replaces MatrixOS program files and adds
+missing content in a single flow. Existing game saves and original files
+are retained. It does not format the card or HDD or change the original
+boot card. Do not delete homebrew entries labelled corrupted in the stock
+PS2 browser: folders without save icons can appear this way.
+
+INSTALLATION PROGRESS
+Setup and updates use clean blue panels and the MatrixOS PS2 button icons.
+The updater and complete installer show a percentage, blue filled progress bar and
+current step. Progress reflects files read back or checked successfully,
+weighted by their sizes. 100% means all steps finished; partial failures
+stay below 100% and show a retry message. Large file copies can hold the
+percentage steady while that file is being verified. Duration depends on
+USB, card and HDD speed. Existing valid covers and cheat files are kept.
+
+FUTURE PROGRAM UPDATES
+In MatrixOS choose Update, then Online (Ethernet/GitHub) or Offline (USB).
+Offline uses the signed UPDATE package in the extracted USB folder.
+The native updater shows progress and returns to the Games screen.
+Complete setup is also available when repairing a damaged installation.
+
+CONTROLLER RETURN
+Start + Select uses a fresh return-loader handoff after stopping the game.
+Native homebrew launch/return tests pass, including 1080i and selected cheats.
+Evergrace on your physical PS2 still needs confirmation.
+
+CHEAT COVERAGE
+Cheats default Off. Select a game, open Cheat Codes, choose codes and save.
+Included packs are matched to the disc ID and executable master hook.
+Unsupported groups are omitted as a whole; mismatched hooks are refused.
+811 candidate disc-ID packs do not cover every title, region or revision.
+Retail hardware validation is still needed. Existing supported custom files
+keep priority. No game ISO is edited.
+
+SETTINGS
+One page contains video output and menu audio only. Confirming a new video
+mode automatically saves it. Normal startup restores that picture without a
+confirmation dialog. A new mode still has a 15-second undo timer.
+For a display problem, hold L1 + R1 during the first five seconds of startup
+to use 480i for that session. This does not change the saved mode.
+Audio changes are saved with Square. Scrolling effects only; no music.
+
+HOME
+Main menu: Home, Games, Saves, Trophies, Update, Settings.
+Home shows recently played games, favourites, USB apps and recent trophies.
+D-pad chooses a panel; L1/R1 chooses an item; Cross opens or plays it.
+Games still opens automatically at startup. Select opens library tools,
+including favourites. Square opens the selected game's labelled settings.
+The Trophies tab shows existing local records; recent unlock history starts
+with records written by this version. Offline awards are not synced to RA.
+
+
+STORAGE
+Setup writes the spare's authorized MatrixOS runtime and boot payload,
+then adds missing files only inside MATRIXOS-COVERS and MATRIXOS-CHEATS
+on the exFAT internal HDD. Existing files, games and saves are preserved.
+An incomplete installation can be retried using the same complete USB.
