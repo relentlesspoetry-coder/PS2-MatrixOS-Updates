@@ -1,0 +1,18 @@
+MatrixOS v0.0.32 offline program update
+
+Extract the MatrixOS-USB-Offline-0.0.32 folder to the root of your PS2 USB.
+In MatrixOS select Update > Offline. Check for v0.0.32 after installing.
+
+For a live trophy test, choose a game with matching offline trophy rules on the HDD.
+Enable Offline trophy tracking and Controller return. Turn Mode 3 Unhook syscalls off.
+Earn a locked trophy, then use Start + Select to return and check the Trophies page.
+
+Repeat the God of War first-chest test (SCUS_973.99)
+Select God of War > Square (Details) > Game Settings > Test first-chest popup.
+Press Cross to launch. Choose New Game and open the first chest.
+Each test launch can show The First of Many once. Your earned count is preserved.
+
+PS1 games on the exFAT HDD
+Copy the prepared HDD files. Put your POPS_IOX.PAK and complete PS1 .VCD disc images in POPS/.
+In Games, press Triangle to refresh. Highlight a PS1 title and press Cross.
+On first launch MatrixOS caches the verified PS1 launcher on its marked card (about 1.5 MiB).
