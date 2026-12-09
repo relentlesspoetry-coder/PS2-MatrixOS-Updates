@@ -1,0 +1,5 @@
+MatrixOS v0.0.45 adds separate PS2 and PS1 game lists, favorites, game previews, and per-disc PS1 trophy pack lookup.
+
+On a PS2 with Ethernet connected, open Update and select Online. An installed v0.0.45 dashboard reports that it is up to date.
+
+Cold-boot configuration is a separate memory-card installation.
