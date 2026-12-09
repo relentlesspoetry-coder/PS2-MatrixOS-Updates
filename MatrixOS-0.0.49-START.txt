@@ -1,0 +1,1 @@
+MatrixOS v0.0.49 displays the 640x480 MatrixOS artwork when the dashboard starts directly from the card. The splash stays visible for at least three seconds before the game library appears. Install with Update > Offline. This dashboard update keeps the card's existing autoboot configuration.
