@@ -1,0 +1,3 @@
+PS1 multi-disc games with matching numbered VCDs share one library tile. Open Preview and press Left or Right to choose the starting disc. Launch prepares POPStarter disc swap lists and routes new saves to the first disc’s virtual card folder. Existing per-disc saves and custom configurations are preserved.
+
+Verified against a 187-disc library and a two-disc Chrono Cross file fixture. In-game swaps still need physical-console confirmation. POPStarter documents swap limitations for Final Fantasy IX and Grandia.
