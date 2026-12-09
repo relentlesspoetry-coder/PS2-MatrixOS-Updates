@@ -1,0 +1,3 @@
+Open Settings > Date and time to change the PS2 console clock. Use Left and Right to select a field, Up and Down to adjust it, and Cross to save. Circle cancels. Enter local time using the console's configured time zone. MatrixOS reads the clock back before confirming the change.
+
+Ethernet update checks use the console clock for certificate validation. If an older updater reports a year of 2000, install this version offline first.
