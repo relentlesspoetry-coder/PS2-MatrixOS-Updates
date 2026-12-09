@@ -1,0 +1,1 @@
+Progress bars now show the full dark-to-light blue gradient at partial progress, including offline updates, setup, cover installation and trophy progress. The Ethernet updater imports trusted certificates individually and reports the console clock if an import fails.
