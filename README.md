@@ -25,7 +25,7 @@ MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an int
 
 **Already running MatrixOS?** Extract the v0.0.91 update folder to the root of a USB stick, then select **Update → Offline** on the PS2. Confirm the header shows **v0.0.91** after installing.
 
-**First installation?** Start with the [v0.0.25 setup kit](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.25/MatrixOS-0.0.25-Offline-USB.zip) on a spare memory card in slot 2, then install the latest USB update.
+**First installation?** The older public setup kit is no longer available. The v0.0.91 USB package is an update for consoles already running MatrixOS.
 
 The Ethernet update channel is separate. PS1 trophy tracking and Start + Select compatibility for every game are not part of v0.0.91.
 
