@@ -11,17 +11,15 @@ MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an int
 - **Preview:** Long titles wrap, and the three Subsistence discs appear under one cover.
 - **Clock:** Compact date and clock, plus 12-hour editing with AM/PM.
 
-### Classic Home
+## Screenshots from PS2 hardware
 
-![MatrixOS v0.0.91 Classic Home with the compact header clock, Resume Games, Patch notes, Recent trophies and USB apps](docs/screenshots/v091-classic-home.png)
+![MatrixOS v0.0.91 Classic Home with Resume Games, patch notes, recent trophy badges, and USB apps](docs/screenshots/v0.0.91/classic-home.png)
 
-### Games and Game Preview
-
-| Games | Game Preview |
+| Games library | Game Preview |
 | --- | --- |
-| ![MatrixOS v0.0.91 Games with a larger blue-glow selection, two-line captions and the A–Z rail](docs/screenshots/v091-games.png) | ![MatrixOS v0.0.91 Game Preview showing a long title wrapped beside the disc details and actions](docs/screenshots/v091-game-preview.png) |
+| ![PS2 game library with Metal Gear Solid 3: Subsistence selected](docs/screenshots/v0.0.91/ps2-library.png) | ![God of War Game Preview with options and recent unlocks](docs/screenshots/v0.0.91/ps2-preview.png) |
 
-Screenshots are from PCSX2 using a generated test library.
+[View all eight screenshots](docs/SCREENSHOTS.md), including Resume Games, Patch notes, PS1 browsing, and Favorites.
 
 ## Install or update
 
