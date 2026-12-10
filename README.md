@@ -6,9 +6,9 @@ MatrixOS is a PS2 dashboard for browsing and launching games from an internal HD
 
 ## Install or update
 
-**Already running MatrixOS?** Download the [v0.0.51 USB update](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.51/MatrixOS-0.0.51-USB-Offline-Update.zip), extract the folder to the root of your USB stick, then select **Update → Offline** on the PS2. With Ethernet connected, you can also use **Update → Online**.
+**Already running MatrixOS?** Download the [v0.0.52 USB update](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.52/MatrixOS-0.0.52-USB-Offline-Update.zip), extract the folder to the root of your USB stick, then select **Update → Offline** on the PS2. With Ethernet connected, you can also use **Update → Online**.
 
-**First installation?** Start with the [v0.0.25 complete setup kit](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.25/MatrixOS-0.0.25-Offline-USB.zip) on a spare memory card in slot 2. Then install the v0.0.51 update.
+**First installation?** Start with the [v0.0.25 complete setup kit](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.0.25/MatrixOS-0.0.25-Offline-USB.zip) on a spare memory card in slot 2. Then install the v0.0.52 update.
 
 ## Offline trophies
 
@@ -22,4 +22,4 @@ Highlight a game and press **Square** to see its options. The compatibility scre
 
 ![God of War’s compatibility settings in MatrixOS v0.0.32](docs/screenshots/game-settings.png)
 
-[Release notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.51) · [All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
+[Release notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.52) · [All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)

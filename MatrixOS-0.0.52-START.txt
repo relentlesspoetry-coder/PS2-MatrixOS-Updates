@@ -1,0 +1,1 @@
+MatrixOS v0.0.52 lets you open Preview and play a known game during an exFAT HDD library refresh. The scanner yields between directory entries and keeps the last complete library visible. Play still validates the selected disc. Closing Preview lets the refresh start again. A first scan with no saved library still needs to find your games.
