@@ -1,0 +1,1 @@
+MatrixOS v0.0.50 improves library browsing on PS2. The selected game's title stays visible during HDD scans. Search shows your query, empty views explain the next controller action, and missing covers have clearer labels. Tab focus slides as you navigate. Cover textures use less memory, and PS1 disc grouping takes less work when filtering the library.
