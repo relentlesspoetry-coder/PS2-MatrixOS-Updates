@@ -27,6 +27,6 @@ MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an int
 
 **First installation?** The older public setup kit is no longer available. The v0.0.91 USB package is an update for consoles already running MatrixOS.
 
-The Ethernet update channel is separate. PS1 trophy tracking and Start + Select compatibility for every game are not part of v0.0.91.
+**Ethernet test:** Connect the console and select **Update → Online** for [v0.0.92](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.92). No USB is needed for this test. PS1 trophy tracking and Start + Select compatibility for every game are not part of v0.0.91.
 
 [All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
