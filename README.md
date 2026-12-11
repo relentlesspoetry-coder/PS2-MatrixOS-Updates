@@ -27,6 +27,6 @@ MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an int
 
 **First installation?** The older public setup kit is no longer available. The v0.0.91 USB package is an update for consoles already running MatrixOS.
 
-**Online update:** Select **Update → Online** for v0.0.96. Offline is the default. In PS2 Game Preview, select **Online Tracking** above Offline Tracking and press X to switch it on (L3 is a shortcut), then select Play. See the [release notes](docs/releases/0.0.96.md) for scope and known issues.
+**Online update:** Select **Update → Online** for v0.0.97. Offline is the default. In PS2 Game Preview, select **Online Tracking** above Offline Tracking and press X to switch it on, then select Play. See the [release notes](docs/releases/0.0.97.md) for scope and known issues.
 
 [All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
