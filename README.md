@@ -27,6 +27,6 @@ MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an int
 
 **First installation?** The older public setup kit is no longer available. The v0.0.91 USB package is an update for consoles already running MatrixOS.
 
-**Online update:** Select **Update → Online** for [v0.0.94](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.94). This build sharpens the developer credit and keeps artwork work off the menu draw loop. No USB is needed.
+**Online update:** Select **Update → Online** for v0.0.95. No USB is needed. Offline trophies remain the default. For the PS2 Online trophy preview, open a supported internal exFAT game’s Preview, press L3 to switch to Online, then press X to play. Enter the local IPv4 address of your signed-in xeRAbora server when prompted. Use native video and default compatibility settings, with cheats off. PS1 is unchanged. This is a hardware test release, not a compatibility guarantee.
 
 [All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
