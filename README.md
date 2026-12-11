@@ -27,6 +27,6 @@ MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an int
 
 **First installation?** The older public setup kit is no longer available. The v0.0.91 USB package is an update for consoles already running MatrixOS.
 
-**Online update:** Select **Update → Online** for [v0.0.93](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.93). Classic Blue is restored, and Classic Black is a separate theme. No USB is needed. PS1 trophy tracking and Start + Select compatibility for every game are not part of v0.0.91.
+**Online update:** Select **Update → Online** for [v0.0.94](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.0.94). This build sharpens the developer credit and keeps artwork work off the menu draw loop. No USB is needed.
 
 [All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
