@@ -1,5 +1,6 @@
 # MatrixOS release history
 
+- [MatrixOS v0.1.17 — San Andreas trophy fixes](0.1.17.md)
 - [MatrixOS v0.1.16 — Large trophy sets](0.1.16.md)
 - [MatrixOS v0.1.15 — Patch notes](0.1.15.md)
 - [MatrixOS v0.1.14 — Start + Select menu fix](0.1.14.md)
