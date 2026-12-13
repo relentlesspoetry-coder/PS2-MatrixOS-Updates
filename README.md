@@ -2,11 +2,11 @@
 
 MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an internal HDD. It offers per-game settings, Classic and Radial themes, and offline trophy tracking for supported PS2 games.
 
-[**Download v0.1.14 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.14/MatrixOS-0.1.14-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.14)
+[**Download v0.1.15 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.15/MatrixOS-0.1.15-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.15)
 
-## What changed in v0.1.14
+## What changed in v0.1.15
 
-Start + Select now retries the rounded pause menu when the display changes. A failed draw leaves the game running. [Release notes](docs/releases/0.1.14.md)
+Rewrote all 114 earlier entries in **Home → Patch notes**. Each version now has a short title and a summary of its changes. [Release notes](docs/releases/0.1.15.md)
 
 ## Screenshots from PS2 hardware
 
@@ -20,10 +20,13 @@ Start + Select now retries the rounded pause menu when the display changes. A fa
 
 ## Install or update
 
-**Already running MatrixOS?** Extract the v0.1.8 update folder to the root of a USB stick, then select **Update → Offline** on the PS2. Confirm the header shows **v0.1.8** after installing.
+- **Online update** — Select **Update → Online** on a PS2 connected by Ethernet.
+- **USB update** — Extract the USB update ZIP to the drive root. Keep the folder intact and choose **Update → Offline**. Leave power on until installation finishes.
+- **New card** — The [first-install preview](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.13-first-install-preview) is for the SCPH-50001 with a formatted, empty MagicGate card in slot 2. Hardware validation is pending.
+- **Gen2** — The PC installer requires an existing bootable 8 MiB PS2 card image.
 
-**First installation?** The older public setup kit is no longer available. The v0.1.8 USB package is an update for consoles already running MatrixOS.
+## Offline trophies
 
-Select **Update → Online** to install v0.1.8. For PS2 games, open Preview and select **Tracker**. Press X to cycle through Native Offline, Online and Disabled. Choose **Return to MatrixOS** to save local awards before powering off. See the [release notes](docs/releases/0.1.8.md) for limitations.
+Choose **Native Offline** in PS2 Game Preview. Enable Controller Return and leave Mode 3 off. Matching trophy rules must be installed on the game HDD. Hold **Start + Select** to check trophies in supported games. Choose **Return to MatrixOS** and wait for the save confirmation before powering off.
 
-[All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
+[Release history](docs/releases/README.md) · [All downloads](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
