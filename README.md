@@ -2,11 +2,11 @@
 
 MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an internal HDD. It offers per-game settings, Classic and Radial themes, and offline trophy tracking for supported PS2 games.
 
-[**Download v0.1.15 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.15/MatrixOS-0.1.15-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.15)
+[**Download v0.1.16 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.16/MatrixOS-0.1.16-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.16)
 
-## What changed in v0.1.15
+## What changed in v0.1.16
 
-Rewrote all 114 earlier entries in **Home → Patch notes**. Each version now has a short title and a summary of its changes. [Release notes](docs/releases/0.1.15.md)
+The native offline tracker now loads all 261 trophies in the tested GTA San Andreas set (SLUS_209.46). [Release notes](docs/releases/0.1.16.md)
 
 ## Screenshots from PS2 hardware
 

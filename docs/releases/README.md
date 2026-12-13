@@ -1,5 +1,6 @@
 # MatrixOS release history
 
+- [MatrixOS v0.1.16 — Large trophy sets](0.1.16.md)
 - [MatrixOS v0.1.15 — Patch notes](0.1.15.md)
 - [MatrixOS v0.1.14 — Start + Select menu fix](0.1.14.md)
 - [MatrixOS v0.1.13 — USB app detection](0.1.13.md)
