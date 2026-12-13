@@ -1,5 +1,6 @@
 # MatrixOS release history
 
+- [MatrixOS v0.1.19 — San Andreas loading fix](0.1.19.md)
 - [MatrixOS v0.1.18 — Trophy browser and repair](0.1.18.md)
 - [MatrixOS v0.1.17 — San Andreas trophy fixes](0.1.17.md)
 - [MatrixOS v0.1.16 — Large trophy sets](0.1.16.md)
