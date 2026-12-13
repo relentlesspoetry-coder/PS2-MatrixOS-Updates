@@ -2,11 +2,11 @@
 
 MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an internal HDD. It offers per-game settings, Classic and Radial themes, and offline trophy tracking for supported PS2 games.
 
-[**Download v0.1.21 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.21/MatrixOS-0.1.21-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.21)
+[**Download v0.1.22 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.22/MatrixOS-0.1.22-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.22)
 
-## What changed in v0.1.21
+## What changed in v0.1.22
 
-The offline tracker retries after repeated timing interruptions. Three San Andreas trophies now wait for CJ to move before checking for new progress. [Release notes](docs/releases/0.1.21.md)
+Usain Bolt, Mystery Shopper Courier and Mecha-Plastic Surgery now require directional input while CJ moves before new progress can count. Scripted movement alone could activate these checks in v0.1.21. [Release notes](docs/releases/0.1.22.md)
 
 ## Screenshots from PS2 hardware
 

@@ -1,5 +1,6 @@
 # MatrixOS release history
 
+- [MatrixOS v0.1.22 — San Andreas intro](0.1.22.md)
 - [MatrixOS v0.1.21 — San Andreas and tracker recovery](0.1.21.md)
 - [MatrixOS v0.1.20 — Offline tracker recovery](0.1.20.md)
 - [MatrixOS v0.1.19 — San Andreas loading fix](0.1.19.md)
