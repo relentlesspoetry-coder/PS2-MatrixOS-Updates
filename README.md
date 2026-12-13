@@ -2,11 +2,11 @@
 
 MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an internal HDD. It offers per-game settings, Classic and Radial themes, and offline trophy tracking for supported PS2 games.
 
-[**Download v0.1.4 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.4/MatrixOS-0.1.4-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.4)
+[**Download v0.1.5 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.5/MatrixOS-0.1.5-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.5)
 
-## What changed in v0.1.4
+## What changed in v0.1.5
 
-Library and launch optimizations. See [release notes](docs/releases/0.1.4.md) for setup and limitations.
+Native trophy protection. See [release notes](docs/releases/0.1.5.md) for setup and limitations.
 
 ## Screenshots from PS2 hardware
 
@@ -20,10 +20,10 @@ Library and launch optimizations. See [release notes](docs/releases/0.1.4.md) fo
 
 ## Install or update
 
-**Already running MatrixOS?** Extract the v0.1.4 update folder to the root of a USB stick, then select **Update → Offline** on the PS2. Confirm the header shows **v0.1.4** after installing.
+**Already running MatrixOS?** Extract the v0.1.5 update folder to the root of a USB stick, then select **Update → Offline** on the PS2. Confirm the header shows **v0.1.5** after installing.
 
-**First installation?** The older public setup kit is no longer available. The v0.1.4 USB package is an update for consoles already running MatrixOS.
+**First installation?** The older public setup kit is no longer available. The v0.1.5 USB package is an update for consoles already running MatrixOS.
 
-**Online update:** Select **Update → Online** for v0.1.4. Offline is the default. In PS2 Game Preview, select **Online Tracking** above Offline Tracking and press X to switch it on, then select Play. See the [release notes](docs/releases/0.1.4.md) for scope and known issues.
+Select **Update → Online** to install v0.1.5. For PS2 games, open Preview and select **Tracker**. Press X to cycle through Native Offline, Online and Disabled. Choose **Return to MatrixOS** to save local awards before powering off. See the [release notes](docs/releases/0.1.5.md) for limitations.
 
 [All releases](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases)
