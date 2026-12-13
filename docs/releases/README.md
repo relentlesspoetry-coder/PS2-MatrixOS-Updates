@@ -1,5 +1,6 @@
 # MatrixOS release history
 
+- [MatrixOS v0.1.26 — Evergrace and dashboard power](0.1.26.md)
 - [MatrixOS v0.1.25 — Evergrace startup](0.1.25.md)
 - [MatrixOS v0.1.24 — San Andreas USA v3.00](0.1.24.md)
 - [MatrixOS v0.1.23 — San Andreas trophy packs](0.1.23.md)
