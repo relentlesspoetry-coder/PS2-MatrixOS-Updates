@@ -2,11 +2,11 @@
 
 MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an internal HDD. It offers per-game settings, Classic and Radial themes, and offline trophy tracking for supported PS2 games.
 
-[**Download v0.1.11 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.11/MatrixOS-0.1.11-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.11)
+[**Download v0.1.12 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.12/MatrixOS-0.1.12-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.12)
 
-## What changed in v0.1.11
+## What changed in v0.1.12
 
-Start memory card services before reading trophies and launch files. The video prompt now shows controller icons. See [release notes](docs/releases/0.1.11.md) or [Gen2 setup](docs/releases/0.1.10.md).
+The dashboard waits for its boot card after reset, retries a failed updater read, and distinguishes unreadable paths from rejected executables. Offline trophies remain available when playtime data cannot load. Damaged playtime records are left untouched. [Release notes](docs/releases/0.1.12.md)
 
 ## Screenshots from PS2 hardware
 
