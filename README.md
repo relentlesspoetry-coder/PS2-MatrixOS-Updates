@@ -4,6 +4,10 @@ MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an int
 
 [**Download v0.1.28 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.28/MatrixOS-0.1.28-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.28)
 
+## In development
+
+[Track v0.1.29 through v0.1.60](docs/development/0.1.60.md) · Home cover caching, dashboard timing, game history and PS1 save checks. The signed download above remains v0.1.28.
+
 ## What changed in v0.1.28
 
 Cached covers now appear sooner when scrolling, and contiguous HDD artwork uses fewer reads. This update includes card recovery safeguards and the Evergrace tracker fix. [Release notes](docs/releases/0.1.28.md)
