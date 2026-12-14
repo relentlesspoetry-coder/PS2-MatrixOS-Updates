@@ -1,5 +1,6 @@
 # MatrixOS release history
 
+- [MatrixOS v0.1.60 — First install preview for SCPH-50001](0.1.60-first-install.md)
 - [MatrixOS v0.1.60 — Signed USB prerelease, Home artwork and game history](../development/0.1.60.md)
 - [MatrixOS v0.1.28 — Dashboard and cover loading](0.1.28.md)
 - [MatrixOS v0.1.26 — Evergrace and dashboard power](0.1.26.md)
