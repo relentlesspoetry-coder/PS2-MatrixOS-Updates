@@ -2,11 +2,11 @@
 
 MatrixOS is a dashboard for browsing and launching PS2 and PS1 games from an internal HDD. It offers per-game settings, Classic and Radial themes, and offline trophy tracking for supported PS2 games.
 
-[**Download v0.1.26 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.26/MatrixOS-0.1.26-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.26)
+[**Download v0.1.28 for USB**](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/download/v0.1.28/MatrixOS-0.1.28-USB-Offline-Update.zip) · [Patch notes and checksums](https://github.com/relentlesspoetry-coder/PS2-MatrixOS-Updates/releases/tag/v0.1.28)
 
-## What changed in v0.1.26
+## What changed in v0.1.28
 
-Evergrace USA v2.00 waits for movement in a loaded area before starting Native Offline. Select on Home opens Power Off PS2. [Release notes](docs/releases/0.1.26.md)
+Cached covers now appear sooner when scrolling, and contiguous HDD artwork uses fewer reads. This update includes card recovery safeguards and the Evergrace tracker fix. [Release notes](docs/releases/0.1.28.md)
 
 ## Screenshots from PS2 hardware
 
